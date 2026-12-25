@@ -3,3 +3,6 @@ public class ExamService {
         System.out.println("Студент: " + result.studentName + ", Ұпай: " + result.score);
     }
 }
+// Жаңа тексеру түсіндірмесі
+// Нәтиже жарияланды
+// Нәтиже сәтті тексеріліп, жарияланды
