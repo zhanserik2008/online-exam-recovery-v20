@@ -3,3 +3,4 @@ public class ExamService {
         System.out.println("Студент: " + result.studentName + ", Ұпай: " + result.score);
     }
 }
+// Онлайн емтихан модулі v2.0
